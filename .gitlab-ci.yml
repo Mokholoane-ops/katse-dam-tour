@@ -1,0 +1,14 @@
+pages:
+  stage: deploy
+  script:
+    - mkdir -p public
+    - cp index.html public/ || true
+    - cp tour.html public/ || true
+    - cp -r Build public/ || true
+    - cp -r TemplateData public/ || true
+    - cp _headers public/ || true
+  artifacts:
+    paths:
+      - public
+  only:
+    - main

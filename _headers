@@ -1,0 +1,12 @@
+/Build/*
+Content-Type: application/octet-stream
+Access-Control-Allow-Origin: *
+
+*.wasm
+Content-Type: application/wasm
+
+*.data
+Content-Type: application/octet-stream
+
+*.js
+Content-Type: application/javascript
